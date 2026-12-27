@@ -1,3 +1,4 @@
+from . import test_i18n
 from . import test_notes_access
 from . import test_share_token
 from . import test_url_validation
