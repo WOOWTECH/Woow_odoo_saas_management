@@ -27,3 +27,14 @@ class TestI18n(ServiceHubFixtureMixin, TransactionCase):
         terms = code_translations.get_python_translations("woow_service_hub", "zh_TW")
         self.assertEqual(terms.get("Name"), "名稱")
         self.assertEqual(terms.get("Category"), "分類")
+
+    def test_portal_page_titles_are_translated(self):
+        for xmlid, source, translated in (
+            ("portal_my_services", "My Services", "我的服務"),
+            ("portal_my_service_detail", "Service Detail", "服務詳情"),
+        ):
+            view = self.env.ref("woow_service_hub.%s" % xmlid)
+            title = '<t t-set="additional_title">%s</t>'
+            with self.subTest(view=xmlid):
+                self.assertIn(title % source, view.with_context(lang="en_US").arch_db)
+                self.assertIn(title % translated, view.with_context(lang="zh_TW").arch_db)

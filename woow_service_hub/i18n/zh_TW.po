@@ -344,6 +344,11 @@ msgid "My Activity Deadline"
 msgstr "我的活動期限"
 
 #. module: woow_service_hub
+#: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_services
+msgid "My Services"
+msgstr "我的服務"
+
+#. module: woow_service_hub
 #. odoo-python
 #: code:addons/woow_service_hub/controllers/portal.py:0
 #: model:ir.model.fields,field_description:woow_service_hub.field_woow_service_category__name
@@ -465,6 +470,11 @@ msgstr "服務分類"
 #: model:ir.model,name:woow_service_hub.model_woow_service_category
 msgid "Service Category"
 msgstr "服務分類"
+
+#. module: woow_service_hub
+#: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_service_detail
+msgid "Service Detail"
+msgstr "服務詳情"
 
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_service_detail

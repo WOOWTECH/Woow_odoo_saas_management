@@ -43,6 +43,7 @@
          ============================================================ -->
     <template id="portal_my_services" name="My Services">
         <t t-call="portal.portal_layout">
+            <t t-set="additional_title">My Services</t>
             <t t-set="breadcrumbs_searchbar" t-value="True"/>
 
             <t t-call="portal.portal_searchbar">
@@ -121,6 +122,9 @@
          ============================================================ -->
     <template id="portal_my_service_detail" name="Service Detail"
               inherit_id="portal.portal_sidebar" primary="True">
+        <xpath expr="//div[hasclass('o_portal_sidebar')]" position="before">
+            <t t-set="additional_title">Service Detail</t>
+        </xpath>
         <xpath expr="//div[hasclass('o_portal_sidebar')]" position="inside">
 
             <div class="row">
