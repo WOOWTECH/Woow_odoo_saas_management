@@ -4,10 +4,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 18.0-20260119\n"
+"Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 03:16+0000\n"
-"PO-Revision-Date: 2026-05-31 03:16+0000\n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
 "Last-Translator: \n"
 "Language-Team: \n"
 "MIME-Version: 1.0\n"
@@ -16,29 +16,35 @@ msgstr ""
 "Plural-Forms: \n"
 
 #. module: woow_service_hub
-#: model_terms:ir.ui.view,arch_db:woow_service_hub.woow_service_view_kanban
-msgid "<i class=\"fa fa-external-link me-1\"/>Open Service"
+#. odoo-python
+#: code:addons/woow_service_hub/models/woow_service.py:0
+msgid "'%(url)s' is not a valid URL. Service: %(service)s"
 msgstr ""
 
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_service_detail
 msgid ""
-"<i class=\"fa fa-external-link\"/>\n"
+"<i class=\"fa fa-external-link me-1\"/>\n"
 "                                            <span>Open Service</span>"
 msgstr ""
 
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_service_detail
 msgid ""
-"<i class=\"fa fa-external-link\"/>\n"
+"<i class=\"fa fa-external-link me-1\"/>\n"
 "                                        <span>Open Service</span>"
 msgstr ""
 
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_services
 msgid ""
-"<i class=\"fa fa-external-link\"/>\n"
+"<i class=\"fa fa-external-link me-1\"/>\n"
 "                                        <span>Open</span>"
+msgstr ""
+
+#. module: woow_service_hub
+#: model_terms:ir.ui.view,arch_db:woow_service_hub.woow_service_view_kanban
+msgid "<i class=\"fa fa-external-link me-1\"/>Open Service"
 msgstr ""
 
 #. module: woow_service_hub
@@ -133,6 +139,8 @@ msgid "Categories"
 msgstr ""
 
 #. module: woow_service_hub
+#. odoo-python
+#: code:addons/woow_service_hub/controllers/portal.py:0
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.woow_service_view_search
 msgid "Category"
 msgstr ""
@@ -329,6 +337,13 @@ msgid "My Activity Deadline"
 msgstr ""
 
 #. module: woow_service_hub
+#: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_services
+msgid "My Services"
+msgstr ""
+
+#. module: woow_service_hub
+#. odoo-python
+#: code:addons/woow_service_hub/controllers/portal.py:0
 #: model:ir.model.fields,field_description:woow_service_hub.field_woow_service_category__name
 msgid "Name"
 msgstr ""
@@ -451,6 +466,11 @@ msgstr ""
 
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_service_detail
+msgid "Service Detail"
+msgstr ""
+
+#. module: woow_service_hub
+#: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_service_detail
 msgid "Service Details"
 msgstr ""
 
@@ -469,6 +489,20 @@ msgstr ""
 #. module: woow_service_hub
 #: model:ir.model.fields,field_description:woow_service_hub.field_woow_service__url
 msgid "Service URL"
+msgstr ""
+
+#. module: woow_service_hub
+#. odoo-python
+#: code:addons/woow_service_hub/models/woow_service.py:0
+msgid ""
+"Service URL contains a dangerous scheme (%(scheme)s). Service: %(service)s"
+msgstr ""
+
+#. module: woow_service_hub
+#. odoo-python
+#: code:addons/woow_service_hub/models/woow_service.py:0
+msgid ""
+"Service URL must use http:// or https:// (got %(scheme)s:). Service: %(service)s"
 msgstr ""
 
 #. module: woow_service_hub
@@ -523,8 +557,31 @@ msgstr ""
 msgid "Website communication history"
 msgstr ""
 
-
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.woow_service_view_form
 msgid "e.g. slack.com"
+msgstr ""
+
+#. module: woow_service_hub
+#: model:ir.module.module,shortdesc:base.module_woow_service_hub
+msgid "WoowTech Service Hub"
+msgstr ""
+
+#. module: woow_service_hub
+#: model:ir.module.module,summary:base.module_woow_service_hub
+msgid "Internal service portal — browse, launch, and share SaaS/web services"
+msgstr ""
+
+#. module: woow_service_hub
+#: model:ir.module.module,description:base.module_woow_service_hub
+msgid ""
+"\n"
+"WoowTech Service Hub\n"
+"====================\n"
+"Centralise all internal SaaS and web services into a colourful card catalogue.\n"
+"\n"
+"* Kanban card wall with logos, colour tags and one-click launch\n"
+"* Three-tier access control (Admin / User / Portal)\n"
+"* Share selected services with external portal contacts\n"
+"* Built-in chatter for per-service discussions\n"
 msgstr ""

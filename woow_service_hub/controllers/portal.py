@@ -1,4 +1,4 @@
-from odoo import http
+from odoo import _, http
 from odoo.http import request
 from odoo.addons.portal.controllers.portal import CustomerPortal, pager as portal_pager
 
@@ -18,8 +18,8 @@ class WoowServicePortal(CustomerPortal):
 
     def _service_get_searchbar_sortings(self):
         return {
-            "name": {"label": "Name", "order": "name asc"},
-            "category": {"label": "Category", "order": "name asc"},
+            "name": {"label": _("Name"), "order": "name asc"},
+            "category": {"label": _("Category"), "order": "name asc"},
         }
 
     @http.route(
