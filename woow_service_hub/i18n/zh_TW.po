@@ -4,12 +4,12 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: Odoo Server 18.0-20260119\n"
+"Project-Id-Version: Odoo Server 18.0\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2026-05-31 03:16+0000\n"
-"PO-Revision-Date: 2026-05-31 11:00+0800\n"
+"POT-Creation-Date: 2026-12-25 00:00+0000\n"
+"PO-Revision-Date: 2026-12-25 00:00+0000\n"
 "Last-Translator: \n"
-"Language-Team: Chinese (Traditional) <>\n"
+"Language-Team: \n"
 "Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
@@ -17,36 +17,42 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #. module: woow_service_hub
-#: model_terms:ir.ui.view,arch_db:woow_service_hub.woow_service_view_kanban
-msgid "<i class=\"fa fa-external-link me-1\"/>Open Service"
-msgstr "<i class=\"fa fa-external-link me-1\"/>開啟服務"
+#. odoo-python
+#: code:addons/woow_service_hub/models/woow_service.py:0
+msgid "'%(url)s' is not a valid URL. Service: %(service)s"
+msgstr "「%(url)s」不是有效的網址。服務：%(service)s"
 
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_service_detail
 msgid ""
-"<i class=\"fa fa-external-link\"/>\n"
+"<i class=\"fa fa-external-link me-1\"/>\n"
 "                                            <span>Open Service</span>"
 msgstr ""
-"<i class=\"fa fa-external-link\"/>\n"
+"<i class=\"fa fa-external-link me-1\"/>\n"
 "                                            <span>開啟服務</span>"
 
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_service_detail
 msgid ""
-"<i class=\"fa fa-external-link\"/>\n"
+"<i class=\"fa fa-external-link me-1\"/>\n"
 "                                        <span>Open Service</span>"
 msgstr ""
-"<i class=\"fa fa-external-link\"/>\n"
+"<i class=\"fa fa-external-link me-1\"/>\n"
 "                                        <span>開啟服務</span>"
 
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_services
 msgid ""
-"<i class=\"fa fa-external-link\"/>\n"
+"<i class=\"fa fa-external-link me-1\"/>\n"
 "                                        <span>Open</span>"
 msgstr ""
-"<i class=\"fa fa-external-link\"/>\n"
+"<i class=\"fa fa-external-link me-1\"/>\n"
 "                                        <span>開啟</span>"
+
+#. module: woow_service_hub
+#: model_terms:ir.ui.view,arch_db:woow_service_hub.woow_service_view_kanban
+msgid "<i class=\"fa fa-external-link me-1\"/>Open Service"
+msgstr "<i class=\"fa fa-external-link me-1\"/>開啟服務"
 
 #. module: woow_service_hub
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.woow_service_view_kanban
@@ -140,6 +146,8 @@ msgid "Categories"
 msgstr "分類"
 
 #. module: woow_service_hub
+#. odoo-python
+#: code:addons/woow_service_hub/controllers/portal.py:0
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.woow_service_view_search
 msgid "Category"
 msgstr "分類"
@@ -336,6 +344,8 @@ msgid "My Activity Deadline"
 msgstr "我的活動期限"
 
 #. module: woow_service_hub
+#. odoo-python
+#: code:addons/woow_service_hub/controllers/portal.py:0
 #: model:ir.model.fields,field_description:woow_service_hub.field_woow_service_category__name
 msgid "Name"
 msgstr "名稱"
@@ -479,6 +489,20 @@ msgid "Service URL"
 msgstr "服務網址"
 
 #. module: woow_service_hub
+#. odoo-python
+#: code:addons/woow_service_hub/models/woow_service.py:0
+msgid ""
+"Service URL contains a dangerous scheme (%(scheme)s). Service: %(service)s"
+msgstr "服務網址使用了危險的通訊協定（%(scheme)s）。服務：%(service)s"
+
+#. module: woow_service_hub
+#. odoo-python
+#: code:addons/woow_service_hub/models/woow_service.py:0
+msgid ""
+"Service URL must use http:// or https:// (got %(scheme)s:). Service: %(service)s"
+msgstr "服務網址必須使用 http:// 或 https://（目前是 %(scheme)s:）。服務：%(service)s"
+
+#. module: woow_service_hub
 #: model:ir.actions.act_window,name:woow_service_hub.woow_service_action
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_home_service
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.portal_my_services
@@ -538,3 +562,36 @@ msgstr "網站通訊紀錄"
 #: model_terms:ir.ui.view,arch_db:woow_service_hub.woow_service_view_form
 msgid "e.g. slack.com"
 msgstr "例如 slack.com"
+
+#. module: woow_service_hub
+#: model:ir.module.module,shortdesc:base.module_woow_service_hub
+msgid "WoowTech Service Hub"
+msgstr "WoowTech 服務中心"
+
+#. module: woow_service_hub
+#: model:ir.module.module,summary:base.module_woow_service_hub
+msgid "Internal service portal — browse, launch, and share SaaS/web services"
+msgstr "內部服務入口：瀏覽、開啟與共享 SaaS／網頁服務"
+
+#. module: woow_service_hub
+#: model:ir.module.module,description:base.module_woow_service_hub
+msgid ""
+"\n"
+"WoowTech Service Hub\n"
+"====================\n"
+"Centralise all internal SaaS and web services into a colourful card catalogue.\n"
+"\n"
+"* Kanban card wall with logos, colour tags and one-click launch\n"
+"* Three-tier access control (Admin / User / Portal)\n"
+"* Share selected services with external portal contacts\n"
+"* Built-in chatter for per-service discussions\n"
+msgstr ""
+"\n"
+"WoowTech 服務中心\n"
+"====================\n"
+"把公司內部所有的 SaaS 與網頁服務集中在一個彩色卡片目錄。\n"
+"\n"
+"* 看板卡片牆，有標誌、顏色標籤與一鍵開啟\n"
+"* 三層存取控制（管理員／使用者／入口網站）\n"
+"* 可把指定的服務共享給外部的入口網站聯絡人\n"
+"* 每個服務都有內建的討論串\n"
